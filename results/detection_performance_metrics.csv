@@ -1,0 +1,2 @@
+Model,Dataset,Total_Records,Threshold,Accuracy,Precision,Recall,F1-Score,ROC-AUC,True_Positives,True_Negatives,False_Positives,False_Negatives,False_Positive_Rate,False_Negative_Rate,Detection_Time_Seconds
+Optimized Isolation Forest,Original Test Set,82332,0.41166959239395257,0.7437934217558179,0.7347551526421819,0.8367378452307421,0.7824373942819424,0.7745518334998724,37931,23307,13693,7401,0.37008108108108106,0.16326215476925793,1.1827370000000883
